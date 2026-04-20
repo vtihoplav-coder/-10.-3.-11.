@@ -1,0 +1,7 @@
+﻿  main.cpp
+C:\Users\AdminTMP\Downloads\DynamicStructuresDemo_VS\dynamic_structures_vs\dynamic_structures_vs\main.cpp(20,54): warning C4003: not enough arguments for function-like macro invocation 'max'
+C:\Users\AdminTMP\Downloads\DynamicStructuresDemo_VS\dynamic_structures_vs\dynamic_structures_vs\main.cpp(20,54): error C2589: '(': illegal token on right side of '::'
+C:\Users\AdminTMP\Downloads\DynamicStructuresDemo_VS\dynamic_structures_vs\dynamic_structures_vs\main.cpp(20): error C2144: syntax error: 'unknown-type' should be preceded by ')'
+C:\Users\AdminTMP\Downloads\DynamicStructuresDemo_VS\dynamic_structures_vs\dynamic_structures_vs\main.cpp(20): error C2144: syntax error: 'unknown-type' should be preceded by ';'
+C:\Users\AdminTMP\Downloads\DynamicStructuresDemo_VS\dynamic_structures_vs\dynamic_structures_vs\main.cpp(20,54): error C2059: syntax error: ')'
+C:\Users\AdminTMP\Downloads\DynamicStructuresDemo_VS\dynamic_structures_vs\dynamic_structures_vs\main.cpp(20,65): error C2059: syntax error: ')'
